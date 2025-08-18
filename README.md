@@ -31,6 +31,12 @@ or a virtual environment creating using venv, Conda, etc.
 * `scikit-learn`
 * `imbalanced-learn`
 
+### Model
+
+As the model is too large to be stored on Git, it is hosted on HuggingFace. Download the `.pkl` file representing the model
+[here](https://huggingface.co/Zeepheru/cnv-heir-classifier/blob/main/heir_clf.pkl), and place it in the `./src/models`
+directory.
+
 ## Usage
 
 Clone this repository into an empty directory.
