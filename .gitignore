@@ -5,6 +5,8 @@
 in/*
 out/*
 
+src/models/*.pkl
+
 # ===================== PYTHON =======================================
 
 # Byte-compiled / optimized / DLL files
